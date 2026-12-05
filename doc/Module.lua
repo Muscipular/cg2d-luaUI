@@ -270,6 +270,15 @@ function ModuleBase:onSceneStateChanged(callback) end
 ---@return LuaEventHandle handle
 function ModuleBase:OnSceneStateChanged(callback) end
 
+---代理 WinMgr.OnSessionActiveStateChange；模块卸载时自动注销。
+---@param callback fun(isActive: boolean)
+---@return LuaEventHandle
+function ModuleBase:onSessionActiveStateChange(callback) end
+
+---@param callback fun(isActive: boolean)
+---@return LuaEventHandle
+function ModuleBase:OnSessionActiveStateChange(callback) end
+
 ---@param callback ModuleWindowFocusChangedCallback @-1 表示无焦点窗口
 ---@return LuaEventHandle handle @调用 handle:Unregister() 反注册
 function ModuleBase:onWindowFocusChanged(callback) end

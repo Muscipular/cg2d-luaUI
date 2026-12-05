@@ -71,8 +71,10 @@
 ---@field canUse boolean @战斗中是否可用
 ---@field techList (LuaPlayerSkillTech|nil)[] @技能等级列表
 
----玩家实时数据，只读；所属会话关闭后，已保存引用的字段返回 nil。
+---玩家实时数据字段只读；所属会话关闭后，已保存引用的字段返回 nil。
 ---@class PlayerDataVal
+---@field isActive boolean|nil @只读；所属会话是否为当前激活会话，实时读取；会话关闭或数据不可读时为 nil
+---@field ActiveSession fun(self: PlayerDataVal): boolean @请求激活所属会话，使用冒号调用；true 表示入队，下次帧边界处理；会话已关闭、未初始化或入队失败返回 false
 ---@field sessionId integer|nil @只读；所属会话的稳定 ID，与窗口及场景变化事件一致；会话关闭后为 nil
 ---@field account string @账号，GBK 字符串；未设置为空串
 ---@field charSide integer @角色槽：0 左侧，1 右侧

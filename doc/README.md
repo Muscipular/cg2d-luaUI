@@ -21,8 +21,8 @@
 | [窗口与元素](sample/window.md) | 窗口事件、引用有效性、元素 ID、排序、属性和回调 |
 | [画布与字体](sample/canvas_text.md) | Canvas 绘制、文本样式、对齐和裁剪 |
 | [鼠标滚轮事件](sample/mouse_wheel.md) | 坐标、滚轮增量、事件消费与注销 |
-| [玩家数据与所属会话](sample/player.md) | 玩家查询、sessionId、窗口所属玩家及数据生命周期 |
-| [会话事件与回收](sample/session_events.md) | 场景变化参数、会话隔离和关闭回收 |
+| [玩家数据与所属会话](sample/player.md) | 玩家查询、sessionId、激活会话、窗口所属玩家及数据生命周期 |
+| [会话事件与回收](sample/session_events.md) | 激活状态事件、场景变化参数、会话隔离和关闭回收 |
 | [自动战斗模块与回调](sample/autobattle.md) | 默认模块、处理器注册/替换、卸载/重载及自定义策略 |
 | [跨会话消息](sample/session_bridge.md) | 数据类型、发送/接收、多订阅和异步派发 |
 | [文件音乐](sample/bgm.md) | 播放模式、循环、句柄状态和资源释放 |

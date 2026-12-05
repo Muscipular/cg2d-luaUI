@@ -287,6 +287,15 @@ function ModuleBase:GetAutoCopliotRoute()
     return self:getAutoCopliotRoute()
 end
 
+-- 订阅所属会话的激活状态变化；模块卸载时自动注销。
+function ModuleBase:onSessionActiveStateChange(callback)
+    return self:ownEvent(winmgr_fn('OnSessionActiveStateChange')(callback))
+end
+
+function ModuleBase:OnSessionActiveStateChange(callback)
+    return self:onSessionActiveStateChange(callback)
+end
+
 function ModuleBase:onSceneStateChanged(callback)
     return self:ownEvent(winmgr_fn('OnSceneStateChanged')(callback))
 end
